@@ -341,7 +341,7 @@ const projects = [
 
         <div class="mt-14 space-y-12">
           <article
-            v-for="(item, index) in experiences"
+            v-for="item in experiences"
             :key="item.company + item.period"
             class="grid gap-6 border-l-2 border-blue-500 pl-6 md:grid-cols-[220px_1fr]"
           >
